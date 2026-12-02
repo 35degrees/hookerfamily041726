@@ -1,5 +1,9 @@
 # SEO PLAN — getting hookerverse.com found, without giving the tree away
 
+**✅ LAUNCHED December 2, 2026 (commit 9b9fa4e2): hookerverse.com is open to search engines; the launch probe
+`node scripts/probe-seo.mjs --base https://hookerverse.com --launched` is 42/42. §13 "Dec 2" is the launch record;
+what follows is now the after-launch watch (§10).**
+
 **Opened October 24, 2026. Last updated October 29, 2026, 14:45 PDT — THE BUILD (§9 steps 0–8) IS COMPLETE AND LIVE
 (still hidden from search), the launch probe `scripts/probe-seo.mjs` is 43/43, Safe Browsing is cleared, Analytics is
 on (since Oct 28), and what is left is the firewall read, a Cloudinary check, and launch-day work (§0.3, §0.4, §12). §0 is the handoff; §13 is the dated record of the discussion behind every decision;
@@ -132,7 +136,8 @@ pages, wait out the firewall's log week, and launch (§12).
 
 ### 0.3 Open items outside the build (from the Oct 24–26 session)
 
-- **WHAT LAUNCH WAITS ON (Oct 26, 13:00 PDT; updated Oct 29, 14:45):** ~~(1) Google's answer on the Safe Browsing
+- **✅ LAUNCHED Dec 2, 2026 — every gate below cleared (Cloudinary 5.62/25, warm-up run, Sam's go); record in §13 "Dec 2".**
+  **WHAT LAUNCH WAITED ON (Oct 26, 13:00 PDT; updated Oct 29, 14:45):** ~~(1) Google's answer on the Safe Browsing
   review~~ ✅ cleared Oct 26 21:18 PDT (§0.2 step 0); (2) the firewall log read ~Nov 2 and the rules moved toward
   challenge/deny — ✅ DONE Nov 3 (below); **(3) Cloudinary has room (added Oct 29):** Google will crawl ~8,500 cards and their portraits, and
   every portrait no one has viewed is a first-time derivative billed to Cloudinary — read Plan Details first; at ~21/25
@@ -906,4 +911,22 @@ and the commits; this is the *why*.
   November** (downloading originals is ~4.5 GB of Cloudinary bandwidth): a script with the Admin API keys in `.env`,
   run when usage is ~10. Cloudinary's own Settings → Backup cannot target a local drive and its copies count toward
   storage — do not enable "Back Up Existing Assets" while credits are tight (Sam, Nov 3: "we'll wait").
+
+### Dec 2 (Wed) — LAUNCH
+
+- **Cloudinary**: Plan Details **5.62/25** (Sam's screenshot) — the gate cleared as predicted. `node scripts/warm-photos.mjs
+  --all` on Sam's "run the warm-up": 4,352 portraits in 398 s, 0 failed, 0 already in Vercel's edge cache (it had
+  emptied in the month since). The notables were already built at Cloudinary in October, so the cost is under the
+  ~3.3-credit estimate; re-read Plan Details in a day.
+- **Launch** on Sam's "launch" (commit **9b9fa4e2**, deploy `hooker-test-fmmy0oyne`): `vercel.json`'s site-wide
+  `X-Robots-Tag: noindex, nofollow` gained `"missing": host hookerverse.com`; the `/data/(.*)` rule gained
+  `X-Robots-Tag: noindex, nofollow` on every host; `static/robots.txt` = `docs/robots-launch.txt` (the draft stays as
+  the probe's reference — change both together). Before deploying, the live deploy (Oct 29, 582fd11a) was confirmed
+  contained in `main` — everything since was docs.
+- **Verified live**: `probe-seo --launched` **42/42**; curled as Googlebot — hookerverse.com pages carry no
+  X-Robots-Tag (second fetch HIT), `/data/person/*.json` carries `noindex, nofollow`, hooker-test still `noindex,
+  nofollow`, per-deploy addresses sit behind Vercel's login with `noindex`, www → 308 to the bare domain. Sitemap
+  8,485 URLs.
+- **Sam's part (Search Console and Bing, his accounts)**: submit `https://hookerverse.com/sitemap.xml` in both;
+  URL-inspect a rich card, a stub and `/`; request indexing for a handful of rich cards. Then the weekly read (§10c).
 
