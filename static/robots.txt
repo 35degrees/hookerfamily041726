@@ -1,19 +1,32 @@
-# BEFORE LAUNCH — nothing here is meant to be indexed. vercel.json also sends `X-Robots-Tag: noindex, nofollow` on
-# every response, so even a bot let in below is told not to list anything. On launch day docs/robots-launch.txt
-# replaces this file (SEO_PLAN §12).
+# LIVE since launch day, December 2, 2026 (SEO_PLAN §12). Copied from docs/robots-launch.txt, which stays the
+# reference the launch probe (scripts/probe-seo.mjs --launched) compares this file against — change both together.
+# vercel.json lifts the X-Robots-Tag noindex for hookerverse.com only; hooker-test, every per-deploy address and
+# /data/ on every host keep it.
 #
-# LINK PREVIEWS ONLY (Oct 26, Sam sharing links before launch): these bots fetch one page to draw the preview card a
-# shared link unfurls into, and index nothing. iMessage and WhatsApp ignore robots.txt; these obey it, so without this
-# group a hookerverse.com link shared on X, Slack, LinkedIn, Discord or Facebook showed as a bare address.
-User-agent: Twitterbot
-User-agent: Slackbot-LinkExpanding
-User-agent: Slackbot
-User-agent: LinkedInBot
-User-agent: Discordbot
-User-agent: facebookexternalhit
+# ONE FILE SERVES BOTH HOSTS. hooker-test.vercel.app must NOT be disallowed here — a crawler has to fetch a page to
+# read its `noindex`, and hooker-test is kept out of every index by its own X-Robots-Tag rule in vercel.json.
+#
+# Sam's rulings (Oct 24): search engines welcome everywhere but the data files; AI TRAINING crawlers kept out; AI
+# SEARCH crawlers allowed ("a cited link in an AI answer is a visitor"); user-triggered fetchers never blocked.
+# robots.txt is a request, not a lock — the firewall (SEO_PLAN §8.3) is what stops the ones that ignore it.
+
+# AI training crawlers — take the corpus, send no readers.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: meta-externalagent
+Disallow: /
+
+# Everyone else: search engines (Googlebot, Bingbot, …), AI search crawlers (OAI-SearchBot, PerplexityBot,
+# Claude-SearchBot), and user-triggered fetchers (ChatGPT-User, Claude-User) all read this group. The pages are
+# server-rendered, so nothing is lost by keeping crawlers off the raw data files and the API. The richness gate is a
+# `noindex` tag on each thin page, never a Disallow here — Google must be able to fetch a page to see its noindex.
+User-agent: *
 Disallow: /data/
 Disallow: /api/
 
-# Everyone else — search engines, AI crawlers, scrapers — stays out until launch.
-User-agent: *
-Disallow: /
+Sitemap: https://hookerverse.com/sitemap.xml
