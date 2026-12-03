@@ -930,3 +930,17 @@ and the commits; this is the *why*.
 - **Sam's part (Search Console and Bing, his accounts)**: submit `https://hookerverse.com/sitemap.xml` in both;
   URL-inspect a rich card, a stub and `/`; request indexing for a handful of rich cards. Then the weekly read (§10c).
 
+### Dec 3 (Thu) — submitted
+
+- **Search Console**: `https://hookerverse.com/sitemap.xml` submitted (a person URL entered there first by mistake was
+  removed — the sitemap box takes only the sitemap file). It showed "Couldn't fetch" on submission, which is Search
+  Console's label before Google's first read: the request log showed Googlebot (Google LLC, verified, `allow`) reading
+  robots.txt, and every `sitemap.xml` read so far came from Sam's own network. **Re-check ~Dec 5: Success, ~8,485
+  discovered.** Indexing requested for `/`, Thomas, Jonathan Edwards 1703, Aaron Burr Jr., Alfred Terry 1827, Harriet
+  Beecher 1811, Dexter Ferry, Sam's card. `/` had been "Indexed, though blocked by robots.txt" (the pre-launch bare
+  listing); its live test said "URL is available to Google — Page can be indexed".
+- **Bing Webmaster Tools**: sitemap submitted, Processing. Bing sign-in is Microsoft / Google / Facebook — not tied to
+  Azure.
+- **Keywords**: there is nowhere to submit them; Sam asked about "modern custom genealogy". Offered (not built): name the
+  offer in plain words on Sam's card (the indexed About page) or in the home description. Never hidden text.
+
