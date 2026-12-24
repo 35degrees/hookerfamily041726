@@ -59,15 +59,19 @@ function placeOf(dl: DateLocation | null | undefined): string | null {
 
 /**
  * THE DESCRIPTION — the grey line under a search result, and the line under a shared link's title.
- * The card's blurb, then the first sentence of its first narrative block (Sam, Oct 24: SEO_PLAN §11.5).
+ * The card's blurb, then the first narrative block's HEADER, then that block's first sentence (Sam, Oct 24:
+ * SEO_PLAN §11.5; header added Dec 24). The sentence was written to follow its header, so alone it dangles ("The
+ * song was written in 1966…" — which song?); the header is a teaser, which is exactly a snippet's job.
  * With neither, a factual line from the vitals and the parents' chips. Null when there is nothing honest to
  * say, and the tag is then left out (Google writes its own rather than reading an empty one).
  */
 export function personDescription(person: Person, n: Neighborhood): string | null {
 	const blurb = (person.notable?.notable_blurb ?? person.bio?.bio_blurb ?? '').trim();
 	const first = [...(person.narrative_blocks ?? [])].sort((a, b) => a.number - b.number)[0];
+	const header = first?.header ? plain(first.header).replace(/[.!?]?$/, (p) => p || '.') : '';
 	const sentence = first?.body ? firstSentence(first.body) : '';
-	if (blurb || sentence) return clip([blurb && blurb.replace(/\.?$/, '.'), sentence].filter(Boolean).join(' '));
+	if (blurb || sentence)
+		return clip([blurb && blurb.replace(/\.?$/, '.'), sentence && header, sentence].filter(Boolean).join(' '));
 
 	const parents = [n.parents?.father?.n, n.parents?.mother?.n].filter(Boolean);
 	const g = genderOf(person);

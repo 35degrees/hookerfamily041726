@@ -32,7 +32,7 @@
 
 	// The one sentence under the site's name in a search result or a shared link (SEO_PLAN §5.7).
 	const HOME_DESCRIPTION =
-		'The descendants of Rev. Thomas Hooker, who founded Hartford, Connecticut, in 1636: four centuries of American history told through one family.';
+		'An interactive genealogy of the descendants of Rev. Thomas Hooker, founder of Hartford in 1636: four centuries of American history told through one family.';
 	const websiteJsonLd = JSON.stringify({
 		'@context': 'https://schema.org',
 		'@type': 'WebSite',
