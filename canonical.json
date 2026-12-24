@@ -1403589,7 +1403589,15 @@
     }
    ],
    "tags": [],
-   "cross_connections": [],
+   "cross_connections": [
+    {
+     "related_id": "HD7618",
+     "type": "connection",
+     "link_text": "Neal Hooker",
+     "display_label": ", his great-great-grandson, traced him back to Joseph Hooker",
+     "lineal_gap": 4
+    }
+   ],
    "classification": {
     "include_in_path_calculation": true,
     "generation_from_thomas": 7,
@@ -1469692,7 +1469700,9 @@
   },
   {
    "id": "HD7618",
-   "former_ids": ["gilbert-hooker"],
+   "former_ids": [
+    "gilbert-hooker"
+   ],
    "is_placeholder": false,
    "bio": {
     "display_name": "Neal Hooker",
@@ -1469750,13 +1469760,21 @@
    "artworks": [],
    "tags": [],
    "research_tags": [],
-   "cross_connections": [],
+   "cross_connections": [
+    {
+     "related_id": "H01713",
+     "type": "connection",
+     "link_text": "Charles Joseph Hooker",
+     "display_label": ", his great-great-grandfather, was born in Oswego with no birth record",
+     "lineal_gap": -4
+    }
+   ],
    "narrative_blocks": [
     {
      "number": 1,
      "category": "legacy",
      "header": "He traced Charles Joseph Hooker's father",
-     "body": "Neal and his girlfriend, Linda Sorbo, traced his father's line back to Thomas Hooker. Its blind spot was Charles Joseph Hooker, born in New York without a birth record among several Charles Hookers his age; Neal tied him to Joseph Hooker through Charles's son Charles J."
+     "body": "Neal and his girlfriend, Linda Sorbo, traced his father's line back to Thomas Hooker. The hardest link was his great-great-grandfather, Charles Joseph Hooker, born in New York without a birth record among several Charles Hookers his age; Neal tied him to Joseph Hooker through Charles's son Charles J."
     }
    ],
    "quotes": [],
