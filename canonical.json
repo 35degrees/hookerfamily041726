@@ -702029,27 +702029,27 @@
    "narrative_blocks": [
     {
      "number": 1,
-     "category": "character",
-     "header": "Pops: squash, skis and a boat anywhere",
-     "body": "To his family Rod was Pops, who played squash, tennis and golf, skied on snow and water, and would take a boat anywhere in the Northwest. He pushed his children to do their best and to be kind."
-    },
-    {
-     "number": 2,
      "category": "career",
      "header": "A banker at both ends of the coast",
      "body": "Rod's banking career ran up and down the West Coast, from United California Bank in Los Angeles to Seattle First National and the San Francisco houses of Crocker and Wells Fargo. In retirement he chaired two property firms."
     },
     {
-     "number": 3,
+     "number": 2,
      "category": "social_reform",
      "header": "Seattle's hospital and its stages",
      "body": "In Seattle Rod gave more than a decade to the board of Swedish Hospital and sat on the boards of the Intiman Theatre and the Henry Art Gallery. Back on the Peninsula he served Mills Peninsula Hospital."
     },
     {
-     "number": 4,
+     "number": 3,
      "category": "military",
      "header": "A Marine, then USC's Man of Troy",
      "body": "Rod served in the Marine Corps from 1958 to 1961. At the University of Southern California he was president of the Business School and won the Man of Troy Award."
+    },
+    {
+     "number": 4,
+     "category": "character",
+     "header": "Pops",
+     "body": "To his family Rod was Pops, who played squash, tennis and golf, skied on snow and water, and would take a boat anywhere in the Northwest. He pushed his children to do their best and to be kind."
     }
    ],
    "cross_connections": [
@@ -1469756,7 +1469756,7 @@
      "number": 1,
      "category": "legacy",
      "header": "He traced Charles Joseph Hooker's father",
-     "body": "Neal traced his father's line back to Thomas Hooker. Its blind spot was Charles Joseph Hooker, born in New York without a birth record among several Charles Hookers his age; Neal tied him to Joseph Hooker through Charles's son Charles J."
+     "body": "Neal, and his girlfriend Linda Sorbo, traced his father's line back to Thomas Hooker. Its blind spot was Charles Joseph Hooker, born in New York without a birth record among several Charles Hookers his age; Neal tied him to Joseph Hooker through Charles's son Charles J."
     }
    ],
    "quotes": [],
