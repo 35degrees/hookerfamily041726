@@ -1469692,12 +1469692,12 @@
   },
   {
    "id": "HD7618",
-   "former_ids": [],
+   "former_ids": ["gilbert-hooker"],
    "is_placeholder": false,
    "bio": {
-    "display_name": "Gilbert Neal Hooker",
-    "first_name": "Gilbert",
-    "middle_name": "Neal",
+    "display_name": "Neal Hooker",
+    "first_name": "Neal",
+    "middle_name": null,
     "maiden_name": null,
     "last_name": "Hooker",
     "married_names": [],
