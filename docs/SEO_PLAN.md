@@ -944,3 +944,22 @@ and the commits; this is the *why*.
 - **Keywords**: there is nowhere to submit them; Sam asked about "modern custom genealogy". Offered (not built): name the
   offer in plain words on Sam's card (the indexed About page) or in the home description. Never hidden text.
 
+### Dec 24 (Thu) — first read of real search traffic; descriptions fixed
+
+- **Measured (Sam's screenshots):** 7,727 indexed of the sitemap's 8,485 in three weeks; not indexed 771 = 719
+  "Discovered – currently not indexed" (Google's queue), 39 "Crawled – currently not indexed", 10 "Excluded by
+  noindex" (stubs reached through chip links, /contact — intended; Google emailed about it Dec 23), 1 "Page with
+  redirect" (the http/www home variants — intended; emailed Dec 8), 2 "Blocked by robots.txt" still validating.
+  28 days: **43 clicks, 4.59K impressions, 495 queries**, nearly all from ~Dec 19. Clicks come from moderately known
+  names (Byron Roche, Suzanne Elrod, James W.C. Pennington, Quentin Roosevelt II, Roger Hooker) and a full question
+  ("did quincy morgan inherit money from her father"). Impressions without clicks: "hilton braithwaite" 870 (Angela
+  Davis's ex-husband — a news spike), "bouvier family" 268 (Wikipedia's query). Several top queries are living,
+  private-date people — Sam's Oct 24 decision working as designed.
+- **Descriptions read cold** (`src/lib/seo.ts` `personDescription`, commit 1e780e60): blurb + NB 1's HEADER + its first
+  sentence. Before, the sentence dangled without its header ("The song was written in 1966…", "Departing presidents
+  had been carrying the furnishings off…"). The stub fallback is unchanged.
+- **"Genealogy" in the words Google reads:** home description "An interactive genealogy of the descendants of Rev.
+  Thomas Hooker, founder of Hartford in 1636: four centuries of American history told through one family." (155
+  chars, so Google shows it whole); HD3386 blurb "Designer of this interactive Hooker family genealogy" (batch.py
+  --ids clean). Card titles left alone. Deployed; probe 42/42.
+
