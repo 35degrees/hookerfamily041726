@@ -673803,7 +673803,15 @@
      "body": "Her first marriage, in 1925, was to Harry Beach Clow Jr., grandson of the founders of both Rand McNally and the Clow Corporation; they had two children, Harry III and Adrian, before divorcing. She later married John Rodman Hooker of California, settling in the Bay Area."
     }
    ],
-   "cross_connections": [],
+   "cross_connections": [
+    {
+     "related_id": "HD6639",
+     "type": "connection",
+     "link_text": "Daphne Hooker Ferst",
+     "display_label": ", her granddaughter, carries Dunham as her middle name",
+     "lineal_gap": 2
+    }
+   ],
    "research_notes": "Wife of John Rodman Hooker (HD3243) as her SECOND husband. Per Tony Hooker pedigree: b. Apr 18, 1906 Winnetka Cook County IL; d. Sept 18, 1982 SF age 76. Cremated, ashes scattered over the desert outside of Palm Springs CA, privately. Daughter of Robert James Dunham (1876-1948) and Ethel Louise Richardson (b.1879). 1920 census in father's household at 1521 N State, Chicago Ward 21, Cook County IL, age 14. 1923 (age 17) issued passport #338954 for travel to Italy/France/England for study and pleasure, departed NY Sept 26, 1923 on the SS Julius Caesar — described as 5'8\", brown eyes, light brown hair. FIRST MARRIAGE Oct 1925 to Harry Beach Clow Jr (1901-2000); 1930 census places them at 52 E Atteridge Rd, Lake Forest Lake County IL. The marriage ended in divorce. SECOND MARRIAGE to John Rodman Hooker (HD3243) — date unknown but before 1934 SS Santa Rosa voyage when they were already traveling as 'John' and 'Josephine Hooker' from address 207 El Cerrito Ave San Mateo CA. 1955 voyage on the Queen Mary from Cherbourg→NY: passport #56725, 5 pieces of baggage; address by then was 15650 Arnold Rd, Sonoma CA. Tony Hooker (Sam's uncle) is descended through this couple.\n[Stage 6Y-264 NB#1 body trim]: original body had 5 sentences, trimmed to first 3. Original body preserved here for reference: 'Josephine Dunham was the daughter of Robert James Dunham (1876-1948), Vice-President of Armour and Company, Director of the Continental and Commercial National Bank, and an officer or director of numerous Chicago corporations (per the 1919 Chicago Blue Book). Family residence was 208 South LaSalle Street, Chicago. The Dunhams were among the city's prominent business families. Mother Ethel Louise Richardson (b.1879). Josephine was raised in Chicago and Cook County wealth.'\n[Stage 6Y-264 NB#2 body trim]: original body had 7 sentences, trimmed to first 3. Original body preserved here for reference: 'In October 1925, age 19, Josephine married Harry Beach Clow Jr. (1901-2000), Yale 1924 graduate and grandson of both the Rand McNally publishing dynasty AND the Clow Corporation pipe-and-valve manufacturing dynasty that built much of Chicago's sewer, water, and fire-hydrant infrastructure. Clow worked for Rand McNally from 1924, rising to vice-president and serving on the board into the 1980s; he was on the Clow Corp board 1933-1980. Known socially as 'Firecracker Harry' for his pyrotechnic party displays. The 1930 census placed the couple at 52 E Atteridge Rd, Lake Forest IL with two young children. The marriage ended in divorce in the early 1930s. Clow remarried 1945 to Leonore Cudahy and lived to 99. He was buried Graceland Cemetery, Chicago.'\n[Stage 6Y-264 NB#3 body trim]: original body had 6 sentences, trimmed to first 3. Original body preserved here for reference: 'By the 1934 SS Santa Rosa voyage SF→NY, Josephine had married John Rodman Hooker, her second husband. Their address by 1934 was 207 El Cerrito Ave, San Mateo CA. By 1955 they had moved to 15650 Arnold Rd, Sonoma. They sailed Cherbourg→NY on the Queen Mary in November 1955 — Josephine carried 5 pieces of baggage on passport #56725; John 0 pieces on passport #50463. She died Sept 18, 1982 in San Francisco age 76; cremated, ashes scattered over the desert outside of Palm Springs CA, privately. Her uncle-in-law John Daggett Hooker had funded the 100-inch Hooker Telescope at Mount Wilson — a connection John Rodman carried in his very name.'",
    "burial": {
     "plot_notes": "Cremated. Ashes scattered over the desert outside of Palm Springs CA, privately (per Tony Hooker pedigree)."
@@ -1334058,14 +1334066,17 @@
    "id": "HD6639",
    "is_placeholder": false,
    "bio": {
-    "display_name": "Daphne Hooker Ferst",
+    "display_name": "Daphne Dunham Hooker Ferst",
     "first_name": "Daphne",
     "last_name": "Ferst",
     "gender": "female",
     "maiden_name": "Hooker",
     "married_names": [
      "Ferst"
-    ]
+    ],
+    "middle_name": "Dunham",
+    "bio_blurb": "Personal wardrobe stylist",
+    "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798590168/bio_page_10_zz6pjf.jpg"
    },
    "birth": {
     "year": 1971,
@@ -1334101,12 +1334112,46 @@
    },
    "number_of_marriages": 1,
    "gender": "female",
-   "cross_connections": [],
+   "cross_connections": [
+    {
+     "related_id": "X02254",
+     "type": "connection",
+     "link_text": "Josephine Dunham Hooker",
+     "display_label": ", her grandmother, was the Chicago Dunham behind her middle name",
+     "lineal_gap": -2
+    }
+   ],
    "is_living": true,
    "former_ids": [
     "daphne-hooker"
    ],
-   "research_notes": "Married Dan Ferst (I06212). Her son Ben Ferst (HD17158) is not Dan's son, per Sam, 29 Dec 2026, so Ben sits on a spouseless children-only row and carries no father link."
+   "research_notes": "Married Dan Ferst (I06212). Her son Ben Ferst (HD17158) is not Dan's son, per Sam, 29 Dec 2026, so Ben sits on a spouseless children-only row and carries no father link.",
+   "career": [
+    {
+     "role": "Founder and personal stylist",
+     "organization": "Daphne Styles",
+     "start_year": 2015
+    },
+    {
+     "role": "Stylist, sales and customer service",
+     "organization": "Chaiken",
+     "start_year": 1995
+    },
+    {
+     "role": "Retail work during college",
+     "organization": "Nordstrom"
+    }
+   ],
+   "education": [
+    {
+     "school_name": "University of the Pacific",
+     "notes": "B.A."
+    },
+    {
+     "school_name": "Fashion Institute of Design & Merchandising",
+     "notes": "Associate degree"
+    }
+   ]
   },
   {
    "id": "HD6640",
@@ -2545825,10 +2545870,12 @@
   {
    "id": "HD17158",
    "bio": {
-    "display_name": "Ben Ferst",
-    "first_name": "Ben",
+    "display_name": "Benjamin Ferst",
+    "first_name": "Benjamin",
     "last_name": "Ferst",
-    "married_names": []
+    "married_names": [],
+    "nickname": "Ben",
+    "chip_first_name": "Ben"
    },
    "gender": "male",
    "birth": {},
@@ -2545864,10 +2545911,12 @@
   {
    "id": "I06212",
    "bio": {
-    "display_name": "Dan Ferst",
-    "first_name": "Dan",
+    "display_name": "Daniel Ferst",
+    "first_name": "Daniel",
     "last_name": "Ferst",
-    "married_names": []
+    "married_names": [],
+    "nickname": "Dan",
+    "chip_first_name": "Dan"
    },
    "gender": "male",
    "birth": {},
