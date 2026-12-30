@@ -1334058,10 +1334058,14 @@
    "id": "HD6639",
    "is_placeholder": false,
    "bio": {
-    "display_name": "Daphne Hooker",
+    "display_name": "Daphne Hooker Ferst",
     "first_name": "Daphne",
-    "last_name": "Hooker",
-    "gender": "female"
+    "last_name": "Ferst",
+    "gender": "female",
+    "maiden_name": "Hooker",
+    "married_names": [
+     "Ferst"
+    ]
    },
    "birth": {
     "year": 1971,
@@ -1334074,7 +1334078,19 @@
     "father_id": "HD3249",
     "mother_id": "X03417"
    },
-   "marriages": [],
+   "marriages": [
+    {
+     "marriage_number": 1,
+     "spouse_id": "I06212",
+     "children_ids": []
+    },
+    {
+     "marriage_number": 2,
+     "children_ids": [
+      "HD17158"
+     ]
+    }
+   ],
    "classification": {
     "is_thomas_descendant": true,
     "is_talcott_descendant": false,
@@ -1334083,9 +1334099,14 @@
     "descent_from_thomas_hooker": true,
     "generation_from_thomas": 12
    },
-   "number_of_marriages": 0,
+   "number_of_marriages": 1,
    "gender": "female",
-   "cross_connections": []
+   "cross_connections": [],
+   "is_living": true,
+   "former_ids": [
+    "daphne-hooker"
+   ],
+   "research_notes": "Married Dan Ferst (I06212). Her son Ben Ferst (HD17158) is not Dan's son, per Sam, 29 Dec 2026, so Ben sits on a spouseless children-only row and carries no father link."
   },
   {
    "id": "HD6640",
@@ -2545775,6 +2545796,88 @@
     {
      "marriage_number": 1,
      "spouse_id": "HD17157",
+     "children_ids": []
+    }
+   ],
+   "number_of_marriages": 1,
+   "narrative_blocks": [],
+   "tags": [],
+   "cross_connections": [],
+   "career": [],
+   "education": [],
+   "classification": {
+    "is_thomas_descendant": false,
+    "is_talcott_descendant": false,
+    "is_thomas_spouse": true,
+    "is_talcott_spouse": false,
+    "is_easter_egg": false,
+    "include_in_path_calculation": false,
+    "descent_from_thomas_hooker": false,
+    "descent_from_john_talcott": false,
+    "generation_from_thomas": null,
+    "generation_from_john_talcott": null
+   },
+   "notable": {
+    "is_notable": false
+   },
+   "is_placeholder": false
+  },
+  {
+   "id": "HD17158",
+   "bio": {
+    "display_name": "Ben Ferst",
+    "first_name": "Ben",
+    "last_name": "Ferst",
+    "married_names": []
+   },
+   "gender": "male",
+   "birth": {},
+   "death": {},
+   "is_living": true,
+   "parents": {
+    "mother_id": "HD6639"
+   },
+   "marriages": [],
+   "number_of_marriages": 0,
+   "narrative_blocks": [],
+   "tags": [],
+   "cross_connections": [],
+   "career": [],
+   "education": [],
+   "classification": {
+    "is_thomas_descendant": true,
+    "is_talcott_descendant": false,
+    "is_thomas_spouse": false,
+    "is_talcott_spouse": false,
+    "is_easter_egg": false,
+    "include_in_path_calculation": true,
+    "descent_from_thomas_hooker": true,
+    "descent_from_john_talcott": false,
+    "generation_from_thomas": 13,
+    "generation_from_john_talcott": null
+   },
+   "notable": {
+    "is_notable": false
+   },
+   "is_placeholder": false
+  },
+  {
+   "id": "I06212",
+   "bio": {
+    "display_name": "Dan Ferst",
+    "first_name": "Dan",
+    "last_name": "Ferst",
+    "married_names": []
+   },
+   "gender": "male",
+   "birth": {},
+   "death": {},
+   "is_living": true,
+   "parents": {},
+   "marriages": [
+    {
+     "marriage_number": 1,
+     "spouse_id": "HD6639",
      "children_ids": []
     }
    ],
