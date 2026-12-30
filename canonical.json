@@ -1334150,10 +1334150,6 @@
      "role": "Stylist, sales and customer service",
      "organization": "Chaiken",
      "start_year": 1995
-    },
-    {
-     "role": "Retail work during college",
-     "organization": "Nordstrom"
     }
    ],
    "education": [
@@ -1334194,7 +1334190,9 @@
     "display_name": "Jennie Hooker",
     "first_name": "Jennie",
     "last_name": "Hooker",
-    "gender": "female"
+    "gender": "female",
+    "bio_blurb": "Realtor",
+    "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798599490/JMH-work-photo_rzpjnu.jpg"
    },
    "birth": {
     "year": 1974
@@ -1334216,7 +1334214,13 @@
    },
    "number_of_marriages": 0,
    "gender": "female",
-   "cross_connections": []
+   "cross_connections": [],
+   "education": [
+    {
+     "school_name": "University of Oregon"
+    }
+   ],
+   "is_living": true
   },
   {
    "id": "X03418",
