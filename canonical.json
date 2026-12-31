@@ -714967,7 +714967,8 @@
     ],
     "nickname": "Shrevie",
     "bio_blurb": "Ran free clinics in Nigeria and Botswana",
-    "chip_first_name": "Shrevie"
+    "chip_first_name": "Shrevie",
+    "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692051/Screenshot_2026-12-30_at_8.38.40_PM_l4eh91.png"
    },
    "birth": {
     "year": 1963,
@@ -715539,11 +715540,13 @@
    "is_placeholder": false,
    "has_descendants_documented": false,
    "bio": {
-    "display_name": "James Shepherd",
+    "display_name": "James McDowell Shepherd",
     "first_name": "James",
     "last_name": "Shepherd",
     "married_names": [],
-    "bio_blurb": "London corporate barrister"
+    "bio_blurb": "London corporate barrister",
+    "middle_name": "McDowell",
+    "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692015/Screenshot_2026-12-30_at_8.38.10_PM_utb1fe.png"
    },
    "birth": {
     "year": 1996,
@@ -715574,7 +715577,13 @@
     "father_id": "I00334",
     "mother_id": "HD3388"
    },
-   "marriages": [],
+   "marriages": [
+    {
+     "marriage_number": 1,
+     "spouse_id": "I06213",
+     "children_ids": []
+    }
+   ],
    "tags": [
     "living_or_recent"
    ],
@@ -715623,7 +715632,7 @@
    "quotes": [],
    "statues": [],
    "research_notes": "James Shepherd, son of Dr. James Shepherd (I00334) and Katherine Shreve Hooker Shepherd (HD3388). Resides in Connecticut.\n[pilot82]: Family resided in Gaborone, Botswana during their father James Shepherd's nine-year posting directing the CDC TB-HIV research program there. Returned to Connecticut when James returned to Yale School of Medicine.",
-   "number_of_marriages": 0,
+   "number_of_marriages": 1,
    "is_living": true
   },
   {
@@ -2545973,6 +2545982,59 @@
    "tags": [],
    "cross_connections": [],
    "career": [],
+   "education": [],
+   "classification": {
+    "is_thomas_descendant": false,
+    "is_talcott_descendant": false,
+    "is_thomas_spouse": true,
+    "is_talcott_spouse": false,
+    "is_easter_egg": false,
+    "include_in_path_calculation": false,
+    "descent_from_thomas_hooker": false,
+    "descent_from_john_talcott": false,
+    "generation_from_thomas": null,
+    "generation_from_john_talcott": null
+   },
+   "notable": {
+    "is_notable": false
+   },
+   "is_placeholder": false
+  },
+  {
+   "id": "I06213",
+   "bio": {
+    "display_name": "Chinami Hamaguchi Shepherd",
+    "first_name": "Chinami",
+    "last_name": "Shepherd",
+    "maiden_name": "Hamaguchi",
+    "married_names": [
+     "Shepherd"
+    ],
+    "gender": "female",
+    "bio_blurb": "Fashion hair stylist",
+    "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692021/Screenshot_2026-12-30_at_8.38.27_PM_cwg7lv.png"
+   },
+   "gender": "female",
+   "birth": {},
+   "death": {},
+   "is_living": true,
+   "parents": {},
+   "marriages": [
+    {
+     "marriage_number": 1,
+     "spouse_id": "HD3395",
+     "children_ids": []
+    }
+   ],
+   "number_of_marriages": 1,
+   "narrative_blocks": [],
+   "tags": [],
+   "cross_connections": [],
+   "career": [
+    {
+     "role": "Hair stylist for fashion houses, international fashion shows and magazine advertisements"
+    }
+   ],
    "education": [],
    "classification": {
     "is_thomas_descendant": false,
