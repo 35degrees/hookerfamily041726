@@ -1,6 +1,7 @@
 # HOOKER GENEALOGY — ENRICHED CODING ROADMAP (FABLE PASS)
 **Date: October 9, 2026 (originated August 3, 2026; the filename tracks the latest edition) — overlay on UX_ROADMAP_063026.md. PROPOSED sequencing; Sam approves before anything moves.**
 **Companion: ENRICHED_DESIGN_FABLE_102926.md (the what/why for every item below).**
+**DECEMBER 31, 2026 (§67): THREE THINGS TO PICK UP NEXT TIME, NONE URGENT, NOTHING BUILT.** Missing timeline blocks for private families (cause known), the iPad freeze (likely causes, fixes ranked), the black scrollbar strobe in Chrome (not reproduced).
 **OCTOBER 27–29, 2026 (§66): CARD BUTTONS, FOOTER, QUIET INVITATIONS, ANALYTICS THAT TELL HOW A CARD WAS OPENED.** "Tony's Path to Thomas" / "Paths to Family"; About and Contact split; contact reasons and the standing "connect your line or have your own family site" line; ladder photos warmed on intent; Analytics switched on (Oct 28) with Card opened `via`. Record in §66; SEO side in SEO_PLAN §0.4.
 **OCTOBER 26, 2026 (§65, written 13:00 PDT): THE SEO BUILD, END TO END** — head tags, the richness gate (8,479 indexable), every narrative block's text now in the page Google reads (§65.3: it was 1 of 7), sitemap, launch robots draft, the home page's link and WebSite data, the page edge cache, contact analytics, and `scripts/probe-seo.mjs` (42/42). §65.5 records the hidden-people audit and Sam's decision to leave narrative blocks as they are. SEO_PLAN.md §0 is the launch checklist.
 **OCTOBER 26, 2026 (§64): PHOTOS THROUGH VERCEL'S EDGE CACHE.** Person photos and the timeline headshots load from `/cld/…` on the site's own host, edge-cached, because Cloudinary's free plan was at 22.8/25 credits; format fixed to `f_webp` (f_auto + a shared cache served one browser's format to another). `scripts/warm-photos.mjs` pre-builds the copies. **Open TODO in §64.5: the `--all` warm-up around Nov 9.** The SEO/deploy work of the same day is in `docs/SEO_PLAN.md` §0.
@@ -7723,3 +7724,74 @@ two standing `@fontsource` import errors.
 - The ENRICHED design doc carries the doctrine in §54 (new); nothing else outstanding from this run besides the
   Cloudinary-gated warm-ups (66.1.5 and SEO_PLAN §0.3).
 
+---
+
+## 67. DECEMBER 31, 2026 — PICK UP NEXT TIME: TIMELINE BLOCKS, THE IPAD FREEZE, THE SCROLLBAR STROBE (review only; NOTHING BUILT)
+
+Sam reported three things and asked for a review: *"none of these are emergencies or worth changing code for, just
+review for possible sources and recommend surgical upgrades and fixes that don't change any general code
+archictecure."* Line numbers are as of `8509e777`. **Suggested order: 67.1, then 67.2 fixes 1 and 2. Leave 67.3
+until it is caught happening. Get Sam's go before building.**
+
+The Kennedy project (`/Users/sth22/Documents/codingDocs/2026/kennedyNov26`) has byte-identical copies of every file
+named below, so anything built here should be carried there too.
+
+### 67.1 Timeline: the 13th-generation Shepherds have no vertical blocks — CAUSE CONFIRMED
+- A living private person (`pv`) ships no dates. `TimelineRail.svelte` `fallbackBirthYear()` (~515) places the block
+  from a public spouse's birth year, or a parent's + 28. Katherine and Dr. James Shepherd are both private or
+  dateless, so there is no anchor and `barFor` returns null. Chinami's fails the same way, through her husband.
+- Size: 655 living private cards; 119 have no block; **118 of those 119 already carry an estimated seat year** in the
+  payload (`t: {y, e: true}`; about 1991 for the brothers).
+- **Fix:** in `TimelineRail.svelte` only, a LAST fallback to `focus.t.y`, and for the married-in branch
+  `hookerSpouse.t.y`. No data change, no real date revealed.
+- Keep it last. Against 86 people whose real birth year is known the seat estimate is off by 9.0 years on average, 25
+  at worst; where a block exists today the two disagree on 189 of 536. Existing blocks must not move.
+
+### 67.2 iPad (Safari): the site sometimes ignores every click, Shuffle included, then recovers — LIKELY, NOT PROVEN
+Not measured on an iPad. Two causes fit, both measured on hooker-test in headless Chrome sending a Safari user agent
+(which turns the app's Safari code on, but is not Safari's own memory or rendering):
+
+**A slow data request.** With `/data/*.json` held for 9 seconds, clicks did nothing, nothing on screen said it was
+loading, and the board caught up when the data arrived. On Shuffle the Safari path also sent the old card off before
+the next one's data was in, leaving the space empty. Regular Chrome (tested on Shuffle) waits silently too, but keeps
+the old card in place. No fetch in this path has a timeout: `navigate.ts` `fetchFeatured` / `focusAfterEarlyExit`
+(~101), `shuffle.svelte.ts` 117 and 141.
+
+**Memory.** `actions/bakeWear.ts` (WebKit only, since `4c66c7e6`, Oct 17) draws two full-card canvases per card, about
+10 MB a card at 2x, and `destroy()` (~183) never frees them. They reached 94 MB after 8 clicks. Not a true leak: a
+forced garbage collection brought it back to 11–19 MB. An iPad could still stall on it.
+
+**Fixes, in order:**
+1. `bakeWear.ts` `destroy()`: set `width = height = 0` on both canvases. Check that a leaving card keeps its worn edge
+   until it is gone.
+2. Time out a card request at about 4 seconds and retry once, in `fetchFeatured` and in shuffle's own two fetches.
+3. Give Shuffle a safety net. Person links use `lockFlight`, which lets go after 2,600 ms whatever happens;
+   `ShuffleNotables.svelte` (~84) waits on `settled` (`featuredLanded` + `landedPersonId`), which has no timer, so a
+   missed landing signal would leave it dead. From reading the code; never seen to happen.
+
+**Ask Sam when it next happens:** was the card gone or still there; Wi-Fi or not; roughly how many cards in.
+
+### 67.3 Chrome desktop: the right scrollbar strobes black, only while things move — NOT REPRODUCED
+- Tried: about 27 card changes in headless Chrome with visible scrollbars at 1440×900, 1440×800 and 1920×1080,
+  including into and out of Hamilton's dark zone. ~1,500 saved frames, none with a dark pixel band at the right edge.
+  Headless may not paint as Sam's Chrome does, so this clears nothing.
+- Best lead: the October strobe had this shape (*"a strobe light dark green to white"*; the comment in `layout.css`
+  ~220): the page colour under the stage showing through Chrome's scrollbar gutter. In the zones that colour is now
+  `--color-ascendmidnight` (#0f1626, nearly black; `layout.css` ~216), and the page height does change during flights.
+- The page scrollbar already has `scrollbar-gutter: stable`, so width is not the issue.
+- **Fix to try, once it can be seen:** an explicit opaque paper `scrollbar-color` on `html`. One rule, unproven.
+- **Ask Sam when it next happens:** whose card he left and whose he went to, and whether either was a dark zone card.
+  A screen recording is best.
+
+### 67.4 Repeating the tests
+Playwright with `channel: 'chrome'` (its own browser is not installed), against hooker-test, never hookerverse.com;
+stub `res.cloudinary.com` and `/cld/`. Scrollbars need `ignoreDefaultArgs: ['--hide-scrollbars']`. The canvas count
+wraps `document.createElement` and keeps a `WeakRef` to each canvas; the freeze test holds `.json` requests in
+`page.route`.
+
+### 67.5 Two content questions waiting on Sam
+- **Katherine Shepherd (HD3388), block 2** still calls George "a London bookseller"; his card now says senior cultural
+  events producer. Proposed: *"Katherine raised her three sons between Africa and Connecticut: James, now a barrister in
+  London, George, a senior producer of cultural events, and Charlie, who started school in Gaborone and is now an
+  athletics director in Santa Cruz."*
+- **Daphne Hooker (HD6639):** does the Chaiken job have an end year?

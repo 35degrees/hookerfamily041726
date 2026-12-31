@@ -9,6 +9,17 @@ The source project is on this machine: **`/Users/sth22/Genealogy project/041726`
 https://hookerverse.com). Read it freely. **Never edit, commit, push or deploy anything in it from the Kennedy
 session**, and never point a Kennedy deploy at its Vercel project (`hooker-test`).
 
+> **Since this was written (checked December 31, 2026).** The copy was made on November 3, at
+> `/Users/sth22/Documents/codingDocs/2026/kennedyNov26`; that project's own `CLAUDE.md` is now the current state, and
+> §3 and §8 below are done or overtaken. What changed in Hookerverse since:
+> - **It is open to search engines** (December 2), so §4's "Hooker sends noindex on every response" is no longer true
+>   of hookerverse.com. Kennedy stays hidden until Sam says otherwise.
+> - **One card change:** a career row can opt in to small type for its organization (`org_small`, commit `9bb9aa27`,
+>   `RightColumn.svelte` and `types/person.ts`). The Kennedy copy doesn't have it.
+> - **Three open display issues, nothing built:** missing timeline blocks for private families, an occasional freeze
+>   on iPad, a black scrollbar strobe in Chrome. Kennedy has the same code, so it has them too. Causes and small fixes:
+>   §67 of the newest `docs/ENRICHED_CODING_ROADMAP_FABLE_*.md` in the Hooker repo.
+
 ---
 
 ## 1. What the Kennedy site is
