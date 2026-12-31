@@ -266,4 +266,6 @@ export interface Career {
 	start_year: number | null;
 	end_year: number | null;
 	notes: string | null;
+	/** Opt-in: draw the organization in the small date type (RightColumn). Absent on most rows. */
+	org_small?: boolean;
 }

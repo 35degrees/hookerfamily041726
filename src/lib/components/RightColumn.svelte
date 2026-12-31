@@ -421,19 +421,23 @@
 			</section>
 		{/if}
 
-		<!-- 2. CAREER (career[]) — notes hidden, carried in title tooltip -->
+		<!-- 2. CAREER (career[]) — notes hidden, carried in title tooltip.
+		     org_small (opt-in per row, canonical career[]; Sam, 123026): the organization wears the dates' small
+		     type instead of following the role after a comma, and the row has no line cap, so a long job is
+		     not cut off. Sam wanted it on the cards he names only, not on every card: absent = the old row. -->
 		{#if careerEntries.length && !stage.phone}
 			<section class="space-y-1">
 				<div class="mb-[2.4px] text-[calc(10px*var(--type-k,1))] font-bold tracking-wider text-blue-900/50 uppercase select-none">
 					Career
 				</div>
 				{#each careerEntries as c, i (i)}
+					{@const small = !!(c.org_small && c.role && c.organization)}
 					<div class="space-y-0.5">
 						<div
-							class="line-clamp-2 text-[calc(13px*var(--type-k,1))] leading-tight font-medium text-slate-800"
+							class="{small ? '' : 'line-clamp-2'} text-[calc(13px*var(--type-k,1))] leading-tight font-medium text-slate-800"
 							title={c.notes ?? careerLine(c)}
 						>
-							{careerLine(c)}{#if careerDates(c)}<span class="ml-1 text-[calc(11.5px*var(--type-k,1))] font-normal text-slate-400">{careerDates(c)}</span>{/if}
+							{small ? c.role : careerLine(c)}{#if small}<span class="ml-1 text-[calc(11.5px*var(--type-k,1))] font-normal text-slate-400">{c.organization}</span>{/if}{#if careerDates(c)}<span class="ml-1 text-[calc(11.5px*var(--type-k,1))] font-normal text-slate-400">{careerDates(c)}</span>{/if}
 						</div>
 					</div>
 				{/each}

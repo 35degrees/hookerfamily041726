@@ -715618,7 +715618,8 @@
    "career": [
     {
      "role": "Barrister, corporate law",
-     "organization": "London"
+     "organization": "London",
+     "org_small": true
     }
    ],
    "military_service": [],
@@ -715711,11 +715712,13 @@
    "career": [
     {
      "role": "Senior producer",
-     "organization": "Fane Cultural Events Management"
+     "organization": "Fane Cultural Events Management",
+     "org_small": true
     },
     {
      "role": "Marketer and bookseller",
-     "organization": "London"
+     "organization": "London",
+     "org_small": true
     }
    ],
    "military_service": [],
@@ -715806,7 +715809,8 @@
    "career": [
     {
      "role": "Athletics director",
-     "organization": "Boys & Girls Club, Santa Cruz"
+     "organization": "Boys & Girls Club, Santa Cruz",
+     "org_small": true
     }
    ],
    "military_service": [],
@@ -716437,29 +716441,34 @@
      "organization": "Yale School of Medicine",
      "location": "New Haven, Connecticut",
      "notes": "Returned to Yale after nine years overseas.",
-     "institution_id": "INST122"
+     "institution_id": "INST122",
+     "org_small": true
     },
     {
      "role": "Owner and manager",
-     "organization": "Smokedown Farm, Sharon, Connecticut"
+     "organization": "Smokedown Farm, Sharon, Connecticut",
+     "org_small": true
     },
     {
      "role": "Director, TB-HIV Research Program",
      "organization": "U.S. Centers for Disease Control and Prevention (CDC)",
      "location": "Gaborone, Botswana",
-     "notes": "Directed CDC's TB and HIV research program in Botswana for several years; family resident in Gaborone during this period."
+     "notes": "Directed CDC's TB and HIV research program in Botswana for several years; family resident in Gaborone during this period.",
+     "org_small": true
     },
     {
      "role": "Tuberculosis advisor",
      "organization": "Government of India (advisory role)",
      "location": "India",
-     "notes": "Advised on national tuberculosis control."
+     "notes": "Advised on national tuberculosis control.",
+     "org_small": true
     },
     {
      "role": "Program assistance",
      "organization": "University of Maryland AIDS treatment program",
      "location": "Nigeria",
-     "notes": "Helped start a large AIDS treatment program in Nigeria."
+     "notes": "Helped start a large AIDS treatment program in Nigeria.",
+     "org_small": true
     }
    ],
    "military_service": [],
@@ -2546048,11 +2546057,13 @@
    "career": [
     {
      "role": "Hair stylist",
-     "organization": "international fashion shows"
+     "organization": "international fashion shows",
+     "org_small": true
     },
     {
      "role": "Hair stylist",
-     "organization": "fashion houses and magazine ads"
+     "organization": "fashion houses and magazine ads",
+     "org_small": true
     }
    ],
    "education": [],
