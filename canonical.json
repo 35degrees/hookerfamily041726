@@ -714968,7 +714968,8 @@
     "nickname": "Shrevie",
     "bio_blurb": "Ran free clinics in Nigeria and Botswana",
     "chip_first_name": "Shrevie",
-    "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692051/Screenshot_2026-12-30_at_8.38.40_PM_l4eh91.png"
+    "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692051/Screenshot_2026-12-30_at_8.38.40_PM_l4eh91.png",
+    "photo_position": "center bottom"
    },
    "birth": {
     "year": 1963,
@@ -715640,11 +715641,13 @@
    "is_placeholder": false,
    "has_descendants_documented": false,
    "bio": {
-    "display_name": "George Shepherd",
+    "display_name": "George Woodward Shepherd",
     "first_name": "George",
     "last_name": "Shepherd",
     "married_names": [],
-    "bio_blurb": "London marketer and bookseller"
+    "bio_blurb": "Senior cultural events producer",
+    "middle_name": "Woodward",
+    "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798691998/Screenshot_2026-12-30_at_8.37.52_PM_ihqfld.png"
    },
    "birth": {
     "year": 1999,
@@ -715707,6 +715710,10 @@
    ],
    "career": [
     {
+     "role": "Senior producer",
+     "organization": "Fane Cultural Events Management"
+    },
+    {
      "role": "Marketer and bookseller",
      "organization": "London"
     }
@@ -715731,12 +715738,15 @@
    "is_placeholder": false,
    "has_descendants_documented": false,
    "bio": {
-    "display_name": "Charles Shepherd",
+    "display_name": "Charles Hooker Shepherd",
     "first_name": "Charles",
     "last_name": "Shepherd",
     "married_names": [],
     "chip_first_name": "Charlie",
-    "nickname": "Charlie"
+    "nickname": "Charlie",
+    "middle_name": "Hooker",
+    "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798691998/Screenshot_2026-12-30_at_8.37.44_PM_icejeu.png",
+    "bio_blurb": "Santa Cruz athletics director"
    },
    "birth": {
     "year": 2002,
@@ -715793,7 +715803,12 @@
      "dates": "Class of 2024"
     }
    ],
-   "career": [],
+   "career": [
+    {
+     "role": "Athletics director",
+     "organization": "Boys & Girls Club, Santa Cruz"
+    }
+   ],
    "military_service": [],
    "institutions": [
     {
@@ -2546032,7 +2546047,12 @@
    "cross_connections": [],
    "career": [
     {
-     "role": "Hair stylist for fashion houses, international fashion shows and magazine advertisements"
+     "role": "Hair stylist",
+     "organization": "international fashion shows"
+    },
+    {
+     "role": "Hair stylist",
+     "organization": "fashion houses and magazine ads"
     }
    ],
    "education": [],
@@ -2582283,7 +2582303,8 @@
    ],
    "url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692362/913794077_18423788389157115_6664507282306451940_n_hdsx2m.jpg",
    "primary_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692362/913794077_18423788389157115_6664507282306451940_n_hdsx2m.jpg",
-   "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692362/913794077_18423788389157115_6664507282306451940_n_hdsx2m.jpg"
+   "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692362/913794077_18423788389157115_6664507282306451940_n_hdsx2m.jpg",
+   "photo_position": "top"
   }
  ],
  "wars": [
