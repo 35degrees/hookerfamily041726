@@ -2546011,7 +2546011,7 @@
      "Shepherd"
     ],
     "gender": "female",
-    "bio_blurb": "Fashion hair stylist",
+    "bio_blurb": "Hair stylist, London / Paris",
     "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692021/Screenshot_2026-12-30_at_8.38.27_PM_cwg7lv.png"
    },
    "gender": "female",
@@ -2546051,7 +2546051,13 @@
    "notable": {
     "is_notable": false
    },
-   "is_placeholder": false
+   "is_placeholder": false,
+   "artworks": [
+    {
+     "artwork_id": "ART413",
+     "artwork_blurb": "Hair styling"
+    }
+   ]
   }
  ],
  "landmarks": [
@@ -2582267,6 +2582273,17 @@
    "url": "https://www.flickr.com/photos/adavey/55002195936/in/photostream/",
    "primary_url": "https://www.flickr.com/photos/adavey/55002195936/in/photostream/",
    "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1792866033/Screenshot_2026-10-24_at_11-resized_pzbqtm.png"
+  },
+  {
+   "id": "ART413",
+   "title": "CARVED",
+   "type": "photograph",
+   "person_ids": [
+    "I06213"
+   ],
+   "url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692362/913794077_18423788389157115_6664507282306451940_n_hdsx2m.jpg",
+   "primary_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692362/913794077_18423788389157115_6664507282306451940_n_hdsx2m.jpg",
+   "photo_url": "https://res.cloudinary.com/dc5clrqtw/image/upload/v1798692362/913794077_18423788389157115_6664507282306451940_n_hdsx2m.jpg"
   }
  ],
  "wars": [
